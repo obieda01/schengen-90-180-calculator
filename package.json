@@ -1,0 +1,24 @@
+{
+  "name": "schengen-90-180-calculator",
+  "version": "1.0.0",
+  "description": "Zero-dependency deterministic EU Visa Code (EC 810/2009) rolling 90/180-day stay and overstay calculator.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "schengen",
+    "90-180",
+    "visa-code",
+    "travel-calculator",
+    "border-control",
+    "tax-residency"
+  ],
+  "author": "Ahmad Obiedat",
+  "license": "MIT",
+  "homepage": "https://schengenaudit.app/en/calculator"
+}
